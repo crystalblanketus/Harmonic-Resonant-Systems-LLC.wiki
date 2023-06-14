@@ -1,3 +1,3 @@
-Find the perfect [Crystal Blanket](https://crystalblanket.com/) at an affordable price at CrystalBlanket.com. We offer a range of options to suit every budget, ensuring that you can experience the luxurious comfort and healing energy of crystals without breaking the bank. Discover the unbeatable prices of Crystal Blankets today.
+Find the perfect [**Crystal Blanket**](https://crystalblanket.com/) at an affordable price at CrystalBlanket.com. We offer a range of options to suit every budget, ensuring that you can experience the luxurious comfort and healing energy of crystals without breaking the bank. Discover the unbeatable prices of Crystal Blankets today.
 
 [![](https://hackmd.io/_uploads/H1yv21Pv2.jpg)](https://crystalblanket.com/)

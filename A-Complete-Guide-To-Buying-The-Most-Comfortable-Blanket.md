@@ -48,4 +48,4 @@ Rayon blankets are derived from natural fibers such as trees and bamboo. They ar
 
 **Wrapping Up**
 
-Selecting the optimal [sleep blankets for adults](https://crystalblanket.com/) ultimately depends on individual taste. Natural fabrics provide breathable insulation, while down or down alternative blankets offer additional warmth for chilly evenings.
+Selecting the optimal [**sleep blankets for adults**](https://crystalblanket.com/) ultimately depends on individual taste. Natural fabrics provide breathable insulation, while down or down alternative blankets offer additional warmth for chilly evenings.

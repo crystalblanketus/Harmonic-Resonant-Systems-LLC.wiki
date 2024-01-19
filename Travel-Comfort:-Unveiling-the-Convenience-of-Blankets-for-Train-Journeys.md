@@ -18,7 +18,7 @@ Embarking on a train journey offers a unique blend of adventure and relaxation, 
 
 **2. Avoiding Shared Linens:** Blankets provided by trains might be shared among passengers. Having a personal travel blanket minimizes contact with shared linens, promoting a sense of cleanliness.
 
-[**https://cdn.shopify.com/s/files/1/0613/2524/6704/files/travel-blankets.jpg?v=1700098727Foldable Blanket for Travel**](https://crystalblanket.com/): Practicality Redefined
+[**Foldable Blanket for Travel**](https://crystalblanket.com/): Practicality Redefined
 
 **Portability:**
 
